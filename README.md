@@ -80,7 +80,7 @@ The Tableau dashboard contains two pages:
 
 ### Page 1 – Viewer Activity Overview
 
-[Viewer Activity Overview Dashboard](Dashboard_Screenshot/Dashboard_page_1.png)
+![Viewer Activity Overview Dashboard](Dashboard_Screenshot/Dashboard_page_1.png)
 
 ### Page 2 – Content & Viewer Behaviour Analysis
 
