@@ -84,7 +84,7 @@ The Tableau dashboard contains two pages:
 
 ### Page 2 – Content & Viewer Behaviour Analysis
 
-[Content & Viewer Behaviour Analysis Dashboard](Dashboard_Screenshot/Dashboard_page_2.png)
+![Content & Viewer Behaviour Analysis](Dashboard_Screenshot/Dashboard_page_2.png)
 
 ## Conclusion
 
